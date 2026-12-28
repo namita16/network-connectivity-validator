@@ -1,0 +1,6 @@
+DeviceName,HostName,Port,Url
+WebServer01,example.com,443,https://example.com
+WebServer02,example.org,443,https://example.org
+ApiServer01,httpbin.org,443,https://httpbin.org/status/200
+ApiServer02,httpbin.org,443,https://httpbin.org/status/503
+InvalidHost,test.invalid,443,https://test.invalid
